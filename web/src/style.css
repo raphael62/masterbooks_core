@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+/* Theme tokens (Tailwind v4) */
+@theme {
+  --color-brand-600: oklch(0.52 0.14 255);
+  --color-brand-700: oklch(0.45 0.14 255);
+}
+
+/* Minimal reset */
+html, body, #root { height: 100%; margin: 0; }
+* { box-sizing: border-box; }

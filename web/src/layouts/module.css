@@ -1,0 +1,15 @@
+/* top bar */
+.topbar{display:flex;align-items:center;gap:16px;padding:8px 12px;background:#0b63ce;color:#fff}
+.brand{font-weight:700}
+.modules{display:flex;gap:8px;flex:1}
+.toplink{padding:6px 10px;border-radius:6px;color:#dbeafe;text-decoration:none}
+.toplink.active,.toplink:hover{background:#084aa0;color:#fff}
+.right select{height:28px;border-radius:6px;border:1px solid #93c5fd;padding:0 6px}
+
+/* shell */
+.content{display:flex;min-height:calc(100vh - 44px)}
+.sidebar{width:230px;border-right:1px solid #e2e8f0;padding:12px 10px;background:#f8fafc}
+.side-title{font-weight:600;margin-bottom:8px}
+.sidelink{display:block;padding:6px 8px;border-radius:6px;color:#334155;text-decoration:none}
+.sidelink.active,.sidelink:hover{background:#eaf2ff}
+.main{flex:1;padding:12px}

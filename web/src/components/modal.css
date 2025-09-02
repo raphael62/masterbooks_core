@@ -1,0 +1,6 @@
+.md-backdrop{position:fixed;inset:0;background:#0b122033;display:flex;align-items:center;justify-content:center;z-index:50}
+.md-sheet{background:#fff;border-radius:10px;box-shadow:0 10px 30px #00000033;max-height:90vh;display:flex;flex-direction:column}
+.md-head{display:flex;align-items:center;justify-content:space-between;padding:10px 12px;border-bottom:1px solid #e2e8f0}
+.md-title{font-weight:600}
+.md-x{background:transparent;border:none;font-size:22px;cursor:pointer;color:#64748b}
+.md-body{padding:10px 12px;overflow:auto}
